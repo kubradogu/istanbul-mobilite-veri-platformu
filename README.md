@@ -1,4 +1,4 @@
-# İstanbul Mobilite Veri Platformu
+.read oturumlar/01/u1_1_ham_veri_kesfi.sql# İstanbul Mobilite Veri Platformu
 
 Bu depo, Tech Istanbul Data Engineering Bootcamp'inin lab ortamını ve bitirme projesinin başlangıç iskeletini taşır. On oturum boyunca İstanbul'un toplu ulaşım ve trafik verisini işleyen uçtan uca bir veri platformunu bu depo üzerinde kurarsınız.
 
